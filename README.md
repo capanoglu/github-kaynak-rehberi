@@ -4,7 +4,7 @@ Yazılım, tasarım, yapay zekâ ve dijital üretim süreçlerinde kullanılabil
 
 Amacım; bir aracı ararken yalnızca adına değil, ne işe yaradığına ve hangi teknolojiyle çalıştığına da kolayca ulaşabilmek. Bu rehberde uygulamalar, kütüphaneler, AI ajanları, otomasyon araçları, eğitim kaynakları ve beceri koleksiyonları bulunuyor.
 
-**Listede 237 farklı repo bulunuyor.** Aynı proje birden fazla kez eklenmedi; bilinen eski adresler güncel kayıtlarla birleştirildi.
+**Listede 238 farklı repo bulunuyor.** Aynı proje birden fazla kez eklenmedi; bilinen eski adresler güncel kayıtlarla birleştirildi.
 
 ## İşleve göre hızlı erişim
 
@@ -21,7 +21,7 @@ Her repo, kullanılan teknoloji veya paket türünden bağımsız olarak **en ba
 | [3D, Oyun ve Mekân Tasarımı](#3d-oyun) | 10 |
 | [Sunum, Diyagram ve Veri Görselleştirme](#sunum-diyagram) | 9 |
 | [Belge İşleme, OCR ve Dosya Dönüştürme](#belge-isleme) | 5 |
-| [Yazım, Dil ve Metin Düzenleme](#yazim-dil) | 5 |
+| [Yazım, Dil ve Metin Düzenleme](#yazim-dil) | 6 |
 | [CRM, Proje Yönetimi ve İş Uygulamaları](#is-uygulamalari) | 10 |
 | [Araştırma, Bilgi Yönetimi ve OSINT](#arastirma-bilgi) | 14 |
 | [AI Ajanları, Bellek ve Genel Beceri Koleksiyonları](#ai-ajanlari) | 20 |
@@ -251,6 +251,7 @@ Açıklamalar proje tanıtımları temel alınarak özetlendi. Bütün projeler 
 | 72 | [Nanako0129/sepia](https://github.com/Nanako0129/sepia) | Kurgu ve profesyonel metinlerde AI kalıplarını azaltıp anlatı yapısını iyileştiren beceri. | Python / yazım becerisi |
 | 205 | [blader/humanizer](https://github.com/blader/humanizer) | Yapay zekâ ile yazılmış metinlerdeki kalıplaşmış anlatımları azaltıp anlamı koruyarak daha doğal bir dille yeniden düzenleyen ajan becerisi. | Markdown / Claude Code / Codex / ajan becerisi |
 | 212 | [durmazoguzhan/turkish-humanify](https://github.com/durmazoguzhan/turkish-humanify) | Türkçe metinlerin cümle yapısını, ritmini ve anlatımını iyileştiren; yeni yazım ve kaynak sadakatini gözeten düzenleme modları sunan ajan becerisi. | Markdown / Claude Code / Türkçe yazım becerisi |
+| 238 | [argosopentech/argos-translate](https://github.com/argosopentech/argos-translate) | Dil paketleri kurulduktan sonra Türkçe dâhil birçok dilde çevrimdışı makine çevirisi yapabilen açık kaynak kütüphane. Python içinden veya komut satırından kullanılabilir. | Python / OpenNMT / makine çevirisi |
 
 [↑ Kategorilere dön](#işleve-göre-hızlı-erişim)
 
