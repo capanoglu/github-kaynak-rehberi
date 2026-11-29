@@ -4,7 +4,7 @@ Yazılım, tasarım, yapay zekâ ve dijital üretim süreçlerinde kullanılabil
 
 Amacım; bir aracı ararken yalnızca adına değil, ne işe yaradığına ve hangi teknolojiyle çalıştığına da kolayca ulaşabilmek. Bu rehberde uygulamalar, kütüphaneler, AI ajanları, otomasyon araçları, eğitim kaynakları ve beceri koleksiyonları bulunuyor.
 
-**Listede 238 farklı repo bulunuyor.** Aynı proje birden fazla kez eklenmedi; bilinen eski adresler güncel kayıtlarla birleştirildi.
+**Listede 239 farklı repo bulunuyor.** Aynı proje birden fazla kez eklenmedi; bilinen eski adresler güncel kayıtlarla birleştirildi.
 
 ## İşleve göre hızlı erişim
 
@@ -14,7 +14,7 @@ Her repo, kullanılan teknoloji veya paket türünden bağımsız olarak **en ba
 |---|---:|
 | [SEO, Reklam ve Pazarlama](#seo-reklam-pazarlama) | 15 |
 | [Grafik Tasarım, Marka ve Görsel Üretim](#grafik-tasarim) | 12 |
-| [Video, Hareketli Grafik ve Logo Animasyonu](#video-motion) | 17 |
+| [Video, Hareketli Grafik ve Logo Animasyonu](#video-motion) | 18 |
 | [Ses, Müzik ve Konuşma Teknolojileri](#ses-muzik) | 10 |
 | [Web Animasyonu ve Etkileşim](#web-animasyonu) | 8 |
 | [Web Geliştirme, Arayüz ve İçerik Yönetimi](#web-gelistirme) | 27 |
@@ -114,6 +114,7 @@ Açıklamalar proje tanıtımları temel alınarak özetlendi. Bütün projeler 
 | 233 | [JohnHeibel/ClaudeAnimationBase](https://github.com/JohnHeibel/ClaudeAnimationBase) | AI kodlama ajanlarıyla el çizimi görünümünde 2D karakter animasyonları hazırlamak için başlangıç kiti; sahne, zaman çizelgesi ve MP4 render araçları sunar. | JavaScript / p5.js / p5.brush / Node.js / FFmpeg |
 | 235 | [sarpstar/cinecode](https://github.com/sarpstar/cinecode) | AI kodlama ajanlarıyla senaryo, kodla üretilen sahneler, ses tasarımı ve MP4 çıktısını birleştirerek kısa film, reklam, açıklayıcı video ve müzik klibi hazırlayan üretim kiti. | Python / JavaScript / Canvas / three.js / FFmpeg / ajan becerisi |
 | 237 | [0xS4N4TG/papercut-explainer](https://github.com/0xS4N4TG/papercut-explainer) | AI kodlama ajanlarıyla katmanlı kâğıt kesme stilinde dikey açıklayıcı videolar üretir; strateji, senaryo, storyboard, seslendirme, sahne oluşturma ve kalite kontrol akışlarını birleştirir. | TypeScript / React / Remotion / Python / FFmpeg / ajan becerileri |
+| 239 | [FlashML-org/FreeVideo](https://github.com/FlashML-org/FreeVideo) | MiniMax H3 modelini ComfyUI içinde yerel olarak çalıştırır. Metin ve referans görsellerle video üretir. | Python / ComfyUI / MiniMax H3 |
 
 [↑ Kategorilere dön](#işleve-göre-hızlı-erişim)
 
