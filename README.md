@@ -4,7 +4,7 @@ Yazılım, tasarım, yapay zekâ ve dijital üretim süreçlerinde kullanılabil
 
 Amacım; bir aracı ararken yalnızca adına değil, ne işe yaradığına ve hangi teknolojiyle çalıştığına da kolayca ulaşabilmek. Bu rehberde uygulamalar, kütüphaneler, AI ajanları, otomasyon araçları, eğitim kaynakları ve beceri koleksiyonları bulunuyor.
 
-**Listede 239 farklı repo bulunuyor.** Aynı proje birden fazla kez eklenmedi; bilinen eski adresler güncel kayıtlarla birleştirildi.
+**Listede 241 farklı repo bulunuyor.** Aynı proje birden fazla kez eklenmedi; bilinen eski adresler güncel kayıtlarla birleştirildi.
 
 ## İşleve göre hızlı erişim
 
@@ -15,10 +15,10 @@ Her repo, kullanılan teknoloji veya paket türünden bağımsız olarak **en ba
 | [SEO, Reklam ve Pazarlama](#seo-reklam-pazarlama) | 15 |
 | [Grafik Tasarım, Marka ve Görsel Üretim](#grafik-tasarim) | 12 |
 | [Video, Hareketli Grafik ve Logo Animasyonu](#video-motion) | 18 |
-| [Ses, Müzik ve Konuşma Teknolojileri](#ses-muzik) | 10 |
+| [Ses, Müzik ve Konuşma Teknolojileri](#ses-muzik) | 11 |
 | [Web Animasyonu ve Etkileşim](#web-animasyonu) | 8 |
 | [Web Geliştirme, Arayüz ve İçerik Yönetimi](#web-gelistirme) | 27 |
-| [3D, Oyun ve Mekân Tasarımı](#3d-oyun) | 10 |
+| [3D, Oyun ve Mekân Tasarımı](#3d-oyun) | 11 |
 | [Sunum, Diyagram ve Veri Görselleştirme](#sunum-diyagram) | 9 |
 | [Belge İşleme, OCR ve Dosya Dönüştürme](#belge-isleme) | 5 |
 | [Yazım, Dil ve Metin Düzenleme](#yazim-dil) | 6 |
@@ -134,6 +134,7 @@ Açıklamalar proje tanıtımları temel alınarak özetlendi. Bütün projeler 
 | 198 | [SessionLoops/PitchNet](https://github.com/SessionLoops/PitchNet) | Vokalin nota/perde bilgisini düzenleme ve sinir ağıyla yeniden sentezleme ses eklentisi. | C++ / JUCE / ses eklentisi |
 | 203 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | Kendi bilgisayarında ses klonlama, ses üretimi, dublaj, transkripsiyon ve sesli kitap oluşturma araçları sunar. | Python / yerel ses AI |
 | 214 | [myshell-ai/MeloTTS](https://github.com/myshell-ai/MeloTTS) | Çok dilli metinden konuşma (TTS) kütüphanesi; İngilizce, İspanyolca, Fransızca, Çince, Japonca ve Korece destekler. **Türkçe dil desteği yok.** | Python / TTS / ses AI |
+| 241 | [Leonxlnx/earshot](https://github.com/Leonxlnx/earshot) | Metin tariflerinden oyun, video ve arayüzler için ses efektleri üretir. Ses dosyalarını analiz edip metinle açıklayabilir. | Python / CLI / MCP / ses sentezi |
 
 [↑ Kategorilere dön](#işleve-göre-hızlı-erişim)
 
@@ -206,6 +207,7 @@ Açıklamalar proje tanıtımları temel alınarak özetlendi. Bütün projeler 
 | 159 | [iamlukethedev/Claw3D](https://github.com/iamlukethedev/Claw3D) | OpenClaw tabanlı 3D oyunlar, simülasyonlar ve uygulamalar geliştirme motoru. | TypeScript / 3D / OpenClaw |
 | 168 | [godotengine/godot](https://github.com/godotengine/godot) | 2D ve 3D oyunları geliştirip farklı platformlara aktarma oyun motoru. | C++ / GDScript / C# |
 | 225 | [robbyant/lingbot-map](https://github.com/robbyant/lingbot-map) | Video veya görüntü akışından kamera pozları ve yoğun 3D sahne geometrisi üreten, uzun diziler için akış tabanlı yeniden oluşturma modeli. | Python / PyTorch / CUDA / 3D AI |
+| 240 | [arjun988/blender-skills](https://github.com/arjun988/blender-skills) | Blender'da modelleme, malzeme, ışıklandırma ve animasyon için AI ajanı becerileri sunar. Blender MCP ile sahne üzerinde işlem yapabilir. | Blender / MCP / ajan becerileri |
 
 [↑ Kategorilere dön](#işleve-göre-hızlı-erişim)
 
